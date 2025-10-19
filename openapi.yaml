@@ -1,0 +1,23 @@
+openapi: 3.0.0
+info:
+  title: Deftform Embed API
+  version: 1.0.0
+servers:
+  - url: https://cloud.yepcode.io/api/sdm/webhooks
+paths:
+  /kineret_deftform:
+    get:
+      summary: Get Deftform iframe
+      operationId: getDeftformForm
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  html:
+                    type: string
